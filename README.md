@@ -7,8 +7,8 @@
 
 **lantern helps you think through a big idea with Claude over many sessions.** A map is a graph of goals, questions, findings, decisions, tasks and *fog*: the areas that cannot be pinned down yet. Claude leads, one round at a time. You work in a local web graph, choose where to go deep, and the map stays the shared record of what you learned and decided.
 
-<p align="center"><a href="examples/README.md"><img src="examples/screenshots/tour.gif" alt="A tour of three example maps: the graph, a question with options, a finding with sources, the agent correcting itself, and the final plan and design doc" width="100%"></a></p>
-<p align="center"><sub>From three example maps. <a href="examples/README.md">Open them yourself</a>.</sub></p>
+<p align="center"><a href="examples/"><img src="examples/screenshots/tour.gif" alt="A tour of three example maps: the graph, a question with options, a finding with sources, the agent correcting itself, and the final plan and design doc" width="100%"></a></p>
+<p align="center"><sub>From three example maps. <a href="examples/">Open them yourself</a>.</sub></p>
 
 ## Why lantern
 
