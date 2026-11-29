@@ -1,10 +1,15 @@
 # GitHub Pages: the README is the landing page at https://pavelvod.github.io/lantern/
 title: lantern
+tagline: Round-based brainstorming for Claude Code
 description: A round-based brainstorming plugin for Claude Code. Claude leads and asks the sharp questions, you answer in a local web graph, and fog turns into decisions over many sessions.
 url: https://pavelvod.github.io
 baseurl: /lantern
 theme: jekyll-theme-cayman
-image: /assets/banner.jpg
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/banner.jpg
 author: pavelvod
 plugins:
   - jekyll-seo-tag
