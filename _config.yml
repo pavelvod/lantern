@@ -11,6 +11,8 @@ defaults:
     values:
       image: /assets/banner.jpg
 author: pavelvod
+webmaster_verifications:
+  google: QEiTS62QVBem7MtJUdQu_dPk4EWVBkTOi87medG1c8E
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
